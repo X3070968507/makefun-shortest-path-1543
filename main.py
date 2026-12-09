@@ -3,9 +3,9 @@ import sys
 from heapq import heappop, heappush
 
 # Group queries by source and run one Dijkstra per distinct source,
-# stopping as soon as every target asked from that source is settled.
-# Zero-weight edges are fine for Dijkstra; exact Python ints keep
-# path totals past 2**53 precise.
+# stopping early once every target asked from that source is settled.
+# Zero-weight edges are fine for Dijkstra, and exact Python ints
+# keep path totals past 2**53 precise.
 
 
 def solve(data):
